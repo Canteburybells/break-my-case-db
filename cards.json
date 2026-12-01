@@ -9696,5 +9696,26 @@
     "spDetail": "強烈にシャッフルする!",
     "autoSkill": ["COMBO BONUS"],
     "autoDetail": "8秒間、コンボボーナス100%UP!"
+  },
+    {
+    "character": "環野揺",
+    "title": "Present for Yuragi",
+    "rarity": "SSR",
+    "type": "誕生日",
+    "event": "",
+    "birthday": "12/2",
+    "image": "image/環野揺 present.jpg",
+    "year": 2026,
+    "date": "2026/12/2",
+    "theme": "Present",
+    "power":6548,
+    "combination": "宇京真央",
+    "attribute": "ムーン",
+    "department": "交際部",
+    "leaderSkill": "交際部スタッフの総合力20%UP!",
+    "spSkill": ["作成","ギミック"],
+    "spDetail": "隣り合ったひらめきピースを5組作る!",
+    "autoSkill": ["SCORE UP"],
+    "autoDetail": "8秒間、獲得スコア70%UP!"
   }
 ]
