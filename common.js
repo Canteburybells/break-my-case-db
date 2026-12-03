@@ -111,7 +111,8 @@ const eventOrder = [
   "Hideout 路地裏で息づく灯",
   "Vignette -Couple/Engawa-",
   "Grand jeté はぐれた星は眠る",
-  "Monument 花陰に咲く追憶"
+  "Monument 花陰に咲く追憶",
+  "Vignette -Genesis/Distance-"
 ]
 
 const characterOrder = [
