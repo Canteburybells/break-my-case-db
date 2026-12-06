@@ -9828,5 +9828,25 @@
     "spDetail": "3列のピースを消す!",
     "autoSkill": ["ASSIST"],
     "autoDetail": "他のカードのオートスキルを発動させる!"
+  },{
+    "character": "節見静",
+    "title": "Present for Shizuka",
+    "rarity": "SSR",
+    "type": "誕生日",
+    "event": "",
+    "birthday": "12/5",
+    "image": "image/節見静 present.jpg",
+    "year": 2026,
+    "date": "2026/12/5",
+    "theme": "Present",
+    "power":6551,
+    "combination": "御門尊",
+    "attribute": "サン",
+    "department": "強行部",
+    "leaderSkill": "強行部スタッフの総合力20%UP!",
+    "spSkill": ["その他"],
+    "spDetail": "全員のオートスキルを発動させる!",
+    "autoSkill": ["SUN SHOWER"],
+    "autoDetail": "12秒間、赤色ピースと桃色ピースの出現確率が大アップ!"
   }
 ]
