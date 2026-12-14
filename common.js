@@ -112,7 +112,8 @@ const eventOrder = [
   "Vignette -Couple/Engawa-",
   "Grand jeté はぐれた星は眠る",
   "Monument 花陰に咲く追憶",
-  "Vignette -Genesis/Distance-"
+  "Vignette -Genesis/Distance-",
+  "Illuminate 冬の帳に光を纏って"
 ]
 
 const characterOrder = [
