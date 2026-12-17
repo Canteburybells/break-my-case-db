@@ -78,10 +78,13 @@ content="『ブレイクマイケース』のカード一覧ページです。�
     oninput="render()"
   >
 
-  <div id="typeFilter">
-  <label><input type="checkbox" name="type" value="恒常" onchange="render()">恒常</label>
-  <label><input type="checkbox" name="type" value="限定" onchange="render()">限定</label>
-  <label><input type="checkbox" name="type" value="報酬" onchange="render()">報酬</label>
+  <div class="filter-group">
+  <h3>種類</h3>
+  <div class="type-filter">
+    <label><input type="checkbox" name="type" value="恒常" onchange="render()">恒常</label>
+    <label><input type="checkbox" name="type" value="限定" onchange="render()">限定</label>
+    <label><input type="checkbox" name="type" value="報酬" onchange="render()">報酬</label>
+  </div>
 </div>
 
   <h3>キャラクター</h3>
