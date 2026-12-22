@@ -5606,7 +5606,7 @@
     "attribute": "サン",
     "department": "管理部",
     "leaderSkill": "チームのオーラ50%UP!",
-    "spSkill": ["作成"],
+    "spSkill": ["作成","ギミック"],
     "spDetail": "ボムを4個作り、すぐに爆発させる!",
     "autoSkill": ["COMBO BONUS"],
     "autoDetail": "5秒間、コンボボーナス100%UP!"
