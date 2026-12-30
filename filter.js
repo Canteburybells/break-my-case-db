@@ -59,6 +59,8 @@ function applyFilters(cards){
   const unownedOnly =
     document.getElementById("unownedOnly")?.checked ?? false
 
+  const owned = unownedOnly ? getOwned() : []
+
   const keyword =
       document.getElementById("keywordSearch")
         ?.value
@@ -83,16 +85,11 @@ function applyFilters(cards){
     if(rarityList.length && !rarityList.includes(card.rarity)) return false
     if(typeList.length && !typeList.includes(card.type)) return false
     if(attrList.length && !attrList.includes(card.attribute)) return false
-    if(attrList.length && !attrList.includes(card.attribute)) return false
     if(deptList.length && !deptList.some(v => [].concat(card.department || []).includes(v))) return false
     if(spList.length && !spList.some(v => [].concat (card.spSkill || []).includes(v))) return false
     if(autoList.length && !autoList.some(v => [].concat (card.autoSkill || []).includes(v))) return false
     if(comboList.length && !comboList.includes(card.combination)) return false
-    if(unownedOnly){
-      const owned = getOwned()
-
-      if(owned.includes(card.id)) return false
-    }
+    if(unownedOnly && owned.includes(card.id)) return false
     if(keyword){
 
       const text = [
