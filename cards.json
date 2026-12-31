@@ -9963,5 +9963,24 @@
     "spDetail": "ダブルコンボピースを3個作る!",
     "autoSkill": ["SUN SHOWER"],
     "autoDetail": "4秒間、赤色ピースと桃色ピースの出現確率が小アップ!"
+  },{
+    "character": "弥代透吾",
+    "title": "A fragment: One",
+    "rarity": "SSR",
+    "type": "限定",
+    "event": "",
+    "birthday": "/",
+    "image": "image/弥代透吾 ブレパ.jpg",
+    "year": 2027,
+    "date": "2027/1/1",
+    "power":6309,
+    "combination": "祠堂恭耶",
+    "attribute": "サン",
+    "department": "",
+    "leaderSkill": "チームの総合力20%UP!",
+    "spSkill": ["作成"],
+    "spDetail": "レインボーピースを1個作る!",
+    "autoSkill": ["SCORE UP"],
+    "autoDetail": "9秒間、獲得スコア150%UP!"
   }
 ]

@@ -56,6 +56,7 @@ const characterDepartment = {
   "新名有": "特務部",
   "神家": "特務部",
   "麻波麗": "特務部",
+  "弥代透吾":"その他"
 }
 
 const eventOrder = [
@@ -128,7 +129,9 @@ const characterOrder = [
   // 交渉部
   "在間樹帆","祠堂恭耶","立科吏来",
   // 特務部
-  "恩田灯世","新名有","神家","麻波麗"
+  "恩田灯世","新名有","神家","麻波麗",
+  // Aporiaスタッフ以外 
+  "弥代透吾"
 ]
 
 const specialOrders = {
